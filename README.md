@@ -77,8 +77,7 @@ If you find our work helpful, please consider citing:
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2610.37046}, 
 }
+```
 
 ## Contact
 yaohaoyu26@stu.pku.edu.cn
-
-```
